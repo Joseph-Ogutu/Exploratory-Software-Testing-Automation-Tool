@@ -1,0 +1,2 @@
+{"t":0,"l":"info","m":"Log session started","d":{"timestamp":"2025-11-19T12:39:00.134Z"}}
+{"t":48134,"l":"info","m":"[OrganizationService] Successfully fetched organization","d":{"organizationId":"54aec2c4-e5c9-49bf-90df-9aea6d76d423","codeIndexingEnabled":false}}
